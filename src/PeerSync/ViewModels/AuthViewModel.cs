@@ -43,7 +43,7 @@ public partial class AuthViewModel : ViewModelBase
     public string ConfirmPassword { get; set; } = "";
 
     // Заголовок формы в зависимости от выбранного режима.
-    public string Title => IsRegisterMode ? "Создать аккаунт" : "С возвращением!";
+    public string Title => IsRegisterMode ? "✨ Создать аккаунт" : "👋 С возвращением!";
 
     // Подзаголовок формы в зависимости от режима.
     public string Subtitle => IsRegisterMode ? "Заполните данные для нового аккаунта" : "Войдите в свой аккаунт PeerSync";

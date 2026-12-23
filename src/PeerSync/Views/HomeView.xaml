@@ -34,8 +34,7 @@
                 <Border Grid.Row="0" Grid.Column="0" Style="{StaticResource Card}">
                     <StackPanel>
                         <TextBlock Text="{Binding RequestsTitle}" Style="{StaticResource TileTitle}"/>
-                        <TextBlock Text="{Binding RequestsText}" Style="{StaticResource Muted}" Margin="0,4,0,14"/>
-                        <Button Content="Перейти к запросам" Style="{StaticResource SecondaryButton}" HorizontalAlignment="Left"
+                        <Button Content="Перейти к запросам" Style="{StaticResource SecondaryButton}" HorizontalAlignment="Left" Margin="0,12,0,0"
                                 Command="{Binding GoCommand}" CommandParameter="requests"/>
                     </StackPanel>
                 </Border>
@@ -44,8 +43,7 @@
                 <Border Grid.Row="0" Grid.Column="2" Style="{StaticResource Card}">
                     <StackPanel>
                         <TextBlock Text="{Binding MatchesTitle}" Style="{StaticResource TileTitle}"/>
-                        <TextBlock Text="{Binding MatchesText}" Style="{StaticResource Muted}" Margin="0,4,0,14"/>
-                        <Button Content="Смотреть напарников" Style="{StaticResource SecondaryButton}" HorizontalAlignment="Left"
+                        <Button Content="Смотреть напарников" Style="{StaticResource SecondaryButton}" HorizontalAlignment="Left" Margin="0,12,0,0"
                                 Command="{Binding GoCommand}" CommandParameter="feed"/>
                     </StackPanel>
                 </Border>
@@ -54,8 +52,7 @@
                 <Border Grid.Row="2" Grid.Column="0" Style="{StaticResource Card}">
                     <StackPanel>
                         <TextBlock Text="{Binding ProfileTitle}" Style="{StaticResource TileTitle}"/>
-                        <TextBlock Text="{Binding ProfileText}" Style="{StaticResource Muted}" Margin="0,4,0,14"/>
-                        <Button Content="Открыть профиль" Style="{StaticResource SecondaryButton}" HorizontalAlignment="Left"
+                        <Button Content="Открыть профиль" Style="{StaticResource SecondaryButton}" HorizontalAlignment="Left" Margin="0,12,0,0"
                                 Command="{Binding GoCommand}" CommandParameter="profile"/>
                     </StackPanel>
                 </Border>
@@ -64,8 +61,7 @@
                 <Border Grid.Row="2" Grid.Column="2" Style="{StaticResource Card}">
                     <StackPanel>
                         <TextBlock Text="{Binding ChatsTitle}" Style="{StaticResource TileTitle}"/>
-                        <TextBlock Text="{Binding ChatsText}" Style="{StaticResource Muted}" Margin="0,4,0,14"/>
-                        <Button Content="Открыть чаты" Style="{StaticResource SecondaryButton}" HorizontalAlignment="Left"
+                        <Button Content="Открыть чаты" Style="{StaticResource SecondaryButton}" HorizontalAlignment="Left" Margin="0,12,0,0"
                                 Command="{Binding GoCommand}" CommandParameter="chats"/>
                     </StackPanel>
                 </Border>
@@ -74,8 +70,7 @@
             <!-- Блок «Напарники»: прокручиваемый список вероятных студентов -->
             <Border Style="{StaticResource Card}" Margin="0,20,0,0">
                 <StackPanel>
-                    <TextBlock Text="Напарники" Style="{StaticResource TileTitle}"/>
-                    <TextBlock Text="Подходящие студенты: статус запроса и быстрые действия" Style="{StaticResource Muted}" Margin="0,4,0,12"/>
+                    <TextBlock Text="🤝 Напарники" Style="{StaticResource TileTitle}" Margin="0,0,0,12"/>
 
                     <!-- Подсказка, если список пуст -->
                     <TextBlock Text="Пока нет подходящих студентов. Заполните профиль: нужен хотя бы один общий предмет."

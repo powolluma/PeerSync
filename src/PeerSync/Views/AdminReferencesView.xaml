@@ -12,7 +12,7 @@
 
         <!-- Заголовок и описание страницы -->
         <StackPanel Grid.Row="0">
-            <TextBlock Text="Справочники" Style="{StaticResource H1}"/>
+            <TextBlock Text="📚 Справочники" Style="{StaticResource H1}"/>
             <TextBlock Text="Предметы и цели обучения, из которых студенты выбирают в профиле."
                        Style="{StaticResource Muted}" Margin="0,4,0,0"/>
         </StackPanel>
@@ -31,7 +31,7 @@
             <!-- Раздел управления предметами -->
             <Border Grid.Column="0" Style="{StaticResource Card}">
                 <DockPanel>
-                    <TextBlock DockPanel.Dock="Top" Text="Предметы" Style="{StaticResource H2}" Margin="0,0,0,10"/>
+                    <TextBlock DockPanel.Dock="Top" Text="📖 Предметы" Style="{StaticResource H2}" Margin="0,0,0,10"/>
 
                     <!-- Поле ввода и кнопка добавления предмета -->
                     <DockPanel DockPanel.Dock="Top" Margin="0,0,0,10">
@@ -71,7 +71,7 @@
             <!-- Раздел управления целями обучения -->
             <Border Grid.Column="2" Style="{StaticResource Card}">
                 <DockPanel>
-                    <TextBlock DockPanel.Dock="Top" Text="Цели обучения" Style="{StaticResource H2}" Margin="0,0,0,10"/>
+                    <TextBlock DockPanel.Dock="Top" Text="🎯 Цели обучения" Style="{StaticResource H2}" Margin="0,0,0,10"/>
 
                     <!-- Поле ввода и кнопка добавления цели -->
                     <DockPanel DockPanel.Dock="Top" Margin="0,0,0,10">

@@ -58,7 +58,7 @@ public partial class HomeViewModel : ViewModelBase
             var ru = new CultureInfo("ru-RU");
 
             // Формирование приветствия и текущей даты
-            Greeting = $"Здравствуйте, {user.FullName}";
+            Greeting = $"Здравствуйте, {user.FullName} 👋";
             DateText = DateTime.Now.ToString("dddd, d MMMM", ru);
 
             // Получение профиля и подсчёт заполненных разделов
@@ -76,7 +76,7 @@ public partial class HomeViewModel : ViewModelBase
 
             // Расчёт процента заполнения профиля
             int percent = filled * 20;
-            ProfileTitle = $"Профиль заполнен на {percent}%";
+            ProfileTitle = $"👤 Профиль заполнен на {percent}%";
             ProfileText = percent == 100 ? "Всё готово для подбора напарников" : "Заполните профиль и расписание, чтобы совпадения были точнее";
 
             // Получение входящих и исходящих запросов
@@ -85,12 +85,12 @@ public partial class HomeViewModel : ViewModelBase
 
             // Подсчёт запросов, ожидающих ответа
             int pending = incoming.Count(r => r.Status == RequestStatus.Pending);
-            RequestsTitle = pending == 0 ? "Новых запросов нет" : $"Новых запросов: {pending}";
+            RequestsTitle = pending == 0 ? "📨 Новых запросов нет" : $"📨 Новых запросов: {pending}";
             RequestsText = "Входящие и исходящие заявки";
 
             // Подсчёт принятых запросов и отображение количества чатов
             int pairs = incoming.Concat(outgoing).Count(r => r.Status == RequestStatus.Accepted);
-            ChatsTitle = pairs == 0 ? "Чатов пока нет" : $"Чатов: {pairs}";
+            ChatsTitle = pairs == 0 ? "💬 Чатов пока нет" : $"💬 Чатов: {pairs}";
             ChatsText = "Переписка с принявшими запрос напарниками";
 
             // Получение первого результата подбора напарников
@@ -104,14 +104,14 @@ public partial class HomeViewModel : ViewModelBase
             if (feed.TotalCount == 0)
             {
                 // Отображение сообщения, если подходящие напарники не найдены
-                MatchesTitle = "Подходящих напарников пока нет";
+                MatchesTitle = "🤝 Подходящих напарников пока нет";
                 MatchesText = "Нужен профиль хотя бы с одним общим предметом";
             }
             else
             {
                 // Отображение количества совпадений и процента лучшего результата
-                MatchesTitle = $"Подходящих напарников: {feed.TotalCount}";
-                MatchesText = $"Лучшее совпадение — {feed.Items[0].Percent}%";
+                MatchesTitle = $"🤝 Подходящих напарников: {feed.TotalCount}";
+                MatchesText = $"Лучшее совпадение - {feed.Items[0].Percent}%";
             }
         });
     }

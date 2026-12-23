@@ -15,15 +15,20 @@ using System.Reflection;
 public partial class NavItem : ObservableObject
 {
     // Создание пункта меню с названием и ключом страницы
-    public NavItem(string title, string key)
+    public NavItem(string title, string key, string icon)
     {
         Title = title;
         Key = key;
+        Icon = icon;
     }
 
     // Название пункта и идентификатор страницы
     public string Title { get; }
     public string Key { get; }
+
+    // Стикер (эмодзи) и подпись для кнопки меню
+    public string Icon { get; }
+    public string Label => $"{Icon}  {Title}";
 
     // Состояние выбора пункта меню
     [ObservableProperty] private bool _isSelected;
@@ -133,24 +138,24 @@ public partial class MainViewModel : ObservableObject
         switch (user.Role)
         {
             case UserRole.Admin:
-                NavItems.Add(new NavItem("Пользователи", "admin-users"));
-                NavItems.Add(new NavItem("Справочники", "admin-refs"));
+                NavItems.Add(new NavItem("Пользователи", "admin-users", "👥"));
+                NavItems.Add(new NavItem("Справочники", "admin-refs", "📚"));
                 firstKey = "admin-users";
                 break;
 
             case UserRole.Teacher:
-                NavItems.Add(new NavItem("Студенты и группы", "teacher"));
+                NavItems.Add(new NavItem("Студенты и группы", "teacher", "🎓"));
                 firstKey = "teacher";
                 break;
 
             default:
                 // Формирование меню студента
-                NavItems.Add(new NavItem("Главная", "home"));
-                NavItems.Add(new NavItem("Профиль", "profile"));
-                NavItems.Add(new NavItem("Расписание", "schedule"));
-                NavItems.Add(new NavItem("Напарники", "feed"));
-                NavItems.Add(new NavItem("Запросы", "requests"));
-                NavItems.Add(new NavItem("Чаты", "chats"));
+                NavItems.Add(new NavItem("Главная", "home", "🏠"));
+                NavItems.Add(new NavItem("Профиль", "profile", "👤"));
+                NavItems.Add(new NavItem("Расписание", "schedule", "📅"));
+                NavItems.Add(new NavItem("Напарники", "feed", "🤝"));
+                NavItems.Add(new NavItem("Запросы", "requests", "📨"));
+                NavItems.Add(new NavItem("Чаты", "chats", "💬"));
                 firstKey = "profile";
 
                 try

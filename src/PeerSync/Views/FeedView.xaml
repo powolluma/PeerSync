@@ -13,7 +13,7 @@
 
         <!-- Заголовок и описание страницы -->
         <StackPanel Grid.Row="0">
-            <TextBlock Text="Напарники" Style="{StaticResource H1}"/>
+            <TextBlock Text="🤝 Напарники" Style="{StaticResource H1}"/>
             <TextBlock Text="Студенты, с которыми у вас совпадают предметы, цели и расписание."
                        Style="{StaticResource Muted}" Margin="0,4,0,0"/>
         </StackPanel>

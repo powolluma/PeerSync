@@ -28,7 +28,7 @@ public sealed class CandidateCardVm
     public string Subjects => string.Join(" - ", Card.CommonSubjects);
 
     // Цели кандидата или прочерк, если целей нет
-    public string Goals => Card.Goals.Count == 0 ? "—" : string.Join(" - ", Card.Goals);
+    public string Goals => Card.Goals.Count == 0 ? "-" : string.Join(" - ", Card.Goals);
 
     // Общее свободное время.
     public string Slots => string.IsNullOrEmpty(Card.CommonSlots) ? "Общего времени нет" : Card.CommonSlots;
@@ -61,7 +61,7 @@ public sealed class CandidateCardVm
     public string StateText => Card.State switch
     {
         CardState.Sent => "Запрос отправлен, ждём ответа",
-        CardState.Received => "Студент отправил вам запрос — ответьте в «Запросах»",
+        CardState.Received => "Студент отправил вам запрос - ответьте в «Запросах»",
         CardState.Paired => "Вы в паре",
         _ => ""
     };
