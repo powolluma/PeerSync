@@ -15,7 +15,7 @@
 
         <!-- заголовок и подпись -->
         <StackPanel Grid.Row="0">
-            <TextBlock Text="Расписание" Style="{StaticResource H1}"/>
+            <TextBlock Text="📅 Расписание" Style="{StaticResource H1}"/>
             <TextBlock Text="Отметьте дни в календаре и время, когда вам удобно заниматься. Слот повторяется каждую неделю."
                        Style="{StaticResource Muted}" Margin="0,4,0,0"/>
         </StackPanel>
@@ -34,7 +34,7 @@
             <!-- календарь -->
             <Border Grid.Column="0" Style="{StaticResource Card}">
                 <StackPanel>
-                    <TextBlock Text="Дни" Style="{StaticResource H2}" Margin="0,0,0,8"/>
+                    <TextBlock Text="📆 Дни" Style="{StaticResource H2}" Margin="0,0,0,8"/>
                     <!-- Viewbox масштабирует календарь до нужного размера -->
                     <Viewbox Width="330" Height="330" Stretch="Uniform">
                         <Calendar x:Name="Cal" SelectionMode="MultipleRange" SelectedDatesChanged="OnDatesChanged"
@@ -50,7 +50,7 @@
                 <DockPanel>
                     <!-- ввод времени -->
                     <StackPanel DockPanel.Dock="Top">
-                        <TextBlock Text="Время занятий" Style="{StaticResource H2}"/>
+                        <TextBlock Text="⏰ Время занятий" Style="{StaticResource H2}"/>
                         <TextBlock Text="Формат 24 часа: ЧЧ:ММ, с шагом 1 час (например 18:00)."
                                    Style="{StaticResource Muted}" Margin="0,4,0,8"/>
                         <StackPanel Orientation="Horizontal">
@@ -69,7 +69,7 @@
                                     VerticalAlignment="Bottom" Margin="12,0,0,0"/>
                         </StackPanel>
 
-                        <TextBlock Text="Выбранные слоты" Style="{StaticResource H2}" Margin="0,24,0,4"/>
+                        <TextBlock Text="✅ Выбранные слоты" Style="{StaticResource H2}" Margin="0,24,0,4"/>
                         <!-- Короткая сводка, сколько слотов добавлено -->
                         <TextBlock Text="{Binding Summary}" Style="{StaticResource Muted}" Margin="0,0,0,8"/>
                     </StackPanel>

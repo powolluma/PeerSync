@@ -5,7 +5,7 @@
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
         xmlns:vm="clr-namespace:PeerSync.ViewModels"
         xmlns:views="clr-namespace:PeerSync.Views"
-        Title="PeerSync — подбор учебных напарников"
+        Title="PeerSync"
         Icon="Assets/icon.ico"
         Width="1280" Height="720" MinWidth="1024" MinHeight="600"
         WindowStartupLocation="CenterScreen"
@@ -102,7 +102,7 @@
                     <ItemsControl ItemsSource="{Binding NavItems}">
                         <ItemsControl.ItemTemplate>
                             <DataTemplate>
-                                <Button Content="{Binding Title}"
+                                <Button Content="{Binding Label}"
                                         Command="{Binding DataContext.NavigateCommand, RelativeSource={RelativeSource AncestorType=Window}}"
                                         CommandParameter="{Binding}">
                                     <Button.Style>

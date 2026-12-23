@@ -71,7 +71,7 @@ public static class SlotHelper
         var parts = ToIntervals(cells)
             .OrderBy(i => (i.Day + 6) % 7) // Сортировка с понедельника
             .ThenBy(i => i.Start)
-            .Select(i => $"{DayName(i.Day)} {i.Start:00}:00–{i.End:00}:00");
+            .Select(i => $"{DayName(i.Day)} {i.Start:00}:00-{i.End:00}:00");
         return string.Join(", ", parts);
     }
 }

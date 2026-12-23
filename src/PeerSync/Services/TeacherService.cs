@@ -83,7 +83,7 @@ public sealed class TeacherService : ITeacherService
             // Переменные для состояния пары
             PairState state;
             string text;
-            string work = "—";
+            string work = "-";
 
             // Проверка наличия пары у студента
             if (accepted is not null)
@@ -107,7 +107,7 @@ public sealed class TeacherService : ITeacherService
             // Пропуск студентов, фильтр которых не совпадает
             if (filter.State is PairState wanted && wanted != state) continue;
             // Объект с данными о студенте и его паре
-            rows.Add(new StudentRow(s.UserId, s.FullName, s.Nickname, s.Group ?? "—", s.Course, string.Join(", ", s.Subjects.OrderBy(x => x)), state, text, work));
+            rows.Add(new StudentRow(s.UserId, s.FullName, s.Nickname, s.Group ?? "-", s.Course, string.Join(", ", s.Subjects.OrderBy(x => x)), state, text, work));
         }
         return rows;
     }

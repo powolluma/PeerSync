@@ -13,7 +13,7 @@
 
         <!-- Заголовок и описание страницы -->
         <StackPanel Grid.Row="0">
-            <TextBlock Text="Профиль" Style="{StaticResource H1}"/>
+            <TextBlock Text="👤 Профиль" Style="{StaticResource H1}"/>
             <TextBlock Text="Расскажите о себе, чтобы находить подходящих напарников."
                        Style="{StaticResource Muted}" Margin="0,4,0,0"/>
         </StackPanel>
@@ -55,10 +55,10 @@
                     <!-- Список предметов с возможностью множественного выбора -->
                     <TextBlock Text="Предметы (выберите минимум один)" Style="{StaticResource FieldLabel}" Margin="0,20,0,8"/>
                     <ItemsControl ItemsSource="{Binding Subjects}">
-                        <!-- Расположение элементов в несколько строк -->
+                        <!-- Плитки идут одна под другой -->
                         <ItemsControl.ItemsPanel>
                             <ItemsPanelTemplate>
-                                <WrapPanel/>
+                                <StackPanel/>
                             </ItemsPanelTemplate>
                         </ItemsControl.ItemsPanel>
                         <!-- Шаблон отображения предмета -->
@@ -73,10 +73,10 @@
                     <!-- Список целей обучения с множественным выбором -->
                     <TextBlock Text="Цели обучения (выберите минимум одну)" Style="{StaticResource FieldLabel}" Margin="0,12,0,8"/>
                     <ItemsControl ItemsSource="{Binding Goals}">
-                        <!-- Расположение элементов в несколько строк -->
+                        <!-- Плитки идут одна под другой -->
                         <ItemsControl.ItemsPanel>
                             <ItemsPanelTemplate>
-                                <WrapPanel/>
+                                <StackPanel/>
                             </ItemsPanelTemplate>
                         </ItemsControl.ItemsPanel>
                         <!-- Шаблон отображения цели -->

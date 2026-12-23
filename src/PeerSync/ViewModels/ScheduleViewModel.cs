@@ -16,7 +16,7 @@ public sealed class SlotItem
     public int End { get; }
 
     // Текстовое представление дня недели и временного интервала
-    public string Text => $"{SlotHelper.DayName(Day)}  {Start:00}:00–{End:00}:00";
+    public string Text => $"{SlotHelper.DayName(Day)}  {Start:00}:00-{End:00}:00";
 }
 
 // Расписание студента

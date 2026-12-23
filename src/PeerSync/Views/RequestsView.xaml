@@ -64,7 +64,7 @@
             <Button DockPanel.Dock="Right" Content="Обновить" Style="{StaticResource SecondaryButton}"
                     Command="{Binding RefreshCommand}" VerticalAlignment="Top"/>
             <StackPanel>
-                <TextBlock Text="Запросы" Style="{StaticResource H1}"/>
+                <TextBlock Text="📨 Запросы" Style="{StaticResource H1}"/>
                 <TextBlock Text="Входящие и исходящие заявки на совместную учёбу."
                            Style="{StaticResource Muted}" Margin="0,4,0,0"/>
             </StackPanel>
@@ -84,7 +84,7 @@
             <!-- Левая карточка: входящие запросы (их прислали вам) -->
             <Border Grid.Column="0" Style="{StaticResource Card}">
                 <DockPanel>
-                    <TextBlock DockPanel.Dock="Top" Text="Входящие" Style="{StaticResource H2}" Margin="0,0,0,8"/>
+                    <TextBlock DockPanel.Dock="Top" Text="📥 Входящие" Style="{StaticResource H2}" Margin="0,0,0,8"/>
                     <ScrollViewer VerticalScrollBarVisibility="Auto">
                         <ItemsControl ItemsSource="{Binding Incoming}" ItemTemplate="{StaticResource RequestTemplate}"/>
                     </ScrollViewer>
@@ -94,7 +94,7 @@
             <!-- Правая карточка: исходящие запросы (их отправили вы) -->
             <Border Grid.Column="2" Style="{StaticResource Card}">
                 <DockPanel>
-                    <TextBlock DockPanel.Dock="Top" Text="Исходящие" Style="{StaticResource H2}" Margin="0,0,0,8"/>
+                    <TextBlock DockPanel.Dock="Top" Text="📤 Исходящие" Style="{StaticResource H2}" Margin="0,0,0,8"/>
                     <ScrollViewer VerticalScrollBarVisibility="Auto">
                         <ItemsControl ItemsSource="{Binding Outgoing}" ItemTemplate="{StaticResource RequestTemplate}"/>
                     </ScrollViewer>

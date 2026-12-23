@@ -12,7 +12,7 @@
 
         <!-- Заголовок и описание страницы -->
         <StackPanel Grid.Row="0">
-            <TextBlock Text="Чаты" Style="{StaticResource H1}"/>
+            <TextBlock Text="💬 Чаты" Style="{StaticResource H1}"/>
             <TextBlock Text="Переписка с напарниками, принявшими ваш запрос."
                        Style="{StaticResource Muted}" Margin="0,4,0,0"/>
         </StackPanel>
